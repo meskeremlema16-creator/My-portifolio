@@ -1,4 +1,4 @@
-# Meskerem Tegegn | Personal Portfolio Website
+# meskerem demise | Personal Portfolio Website
 
 A responsive personal portfolio website built for the **Internet Programming I (INSY3061)** individual assignment at Wollo University, Kombolcha Institute of Technology, Department of Information Systems.
 
@@ -6,7 +6,7 @@ The site presents my background, skills, projects, education, and contact inform
 
 ## Live Demo and Repository
 
-- GitHub repository: `https://github.com/<your-username>/<your-repo>`  <!-- replace -->
+- GitHub repository: `https://github.com/<meskerem-demise>/<My-portifolio>`  <!-- replace -->
 - Live site (optional): `https://<your-username>.github.io/<your-repo>/`  <!-- replace -->
 
 ## Features
@@ -60,7 +60,7 @@ PersonalWebsite/
 
 1. Download or clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/<meskerem-demise>/<your-repo>.git
    ```
 2. Open the project folder.
 3. Double-click `index.html` to open it in a browser (Chrome, Edge, or Firefox).
@@ -82,7 +82,7 @@ No installation or build step is needed. For live reloading you can optionally u
 
 ## Author
 
-**Meskerem Tegegn**
+**Meskerem demise**
 3rd-year Information Systems student, Wollo University
 Email: meskeremlema16@gmail.com
 
