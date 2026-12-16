@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern scientific calculator with memory, history, and keyboard support.">
+    <title>Scientific Calculator | Meskerem</title>
+    <link rel="stylesheet" href="css/apps.css">
+    <script src="js/calculator.js" defer></script>
+</head>
+<body class="app-page">
+    <main class="app-shell calculator-shell">
+        <a class="back-link" href="index.html#projects">← Back to portfolio</a>
+        <header class="app-heading">
+            <p class="app-eyebrow">Precision workspace</p>
+            <h1>Scientific Calculator</h1>
+            <p>Enter a value before choosing a function. Use 2nd for inverse trig and the keyboard for quick input.</p>
+        </header>
+
+        <section class="calculator" aria-label="Calculator">
+            <div class="calculator-toolbar">
+                <button class="calc-tool-button" id="angle-mode" type="button" aria-label="Angle mode: degrees">DEG</button>
+                <span class="memory-indicator" id="memory-indicator">Memory empty</span>
+                <button class="calc-tool-button" id="history-toggle" type="button" aria-expanded="false" aria-controls="history-panel">History</button>
+            </div>
+            <div class="calculator-readout">
+                <div class="calculator-readout-top">
+                    <p class="calculator-expression" id="expression" aria-hidden="true"></p>
+                    <button class="calc-delete" id="delete-digit" type="button" aria-label="Delete last digit" title="Delete last digit">×</button>
+                </div>
+                <output class="calculator-display" id="display" aria-live="polite" aria-atomic="true">0</output>
+            </div>
+            <div class="memory-row" aria-label="Memory controls">
+                <button class="calc-memory-key" data-memory="clear" type="button">MC</button>
+                <button class="calc-memory-key" data-memory="recall" type="button">MR</button>
+                <button class="calc-memory-key" data-memory="add" type="button">M+</button>
+                <button class="calc-memory-key" data-memory="subtract" type="button">M−</button>
+            </div>
+            <div class="calculator-grid" aria-label="Calculator keys">
+                <button class="calc-key key-muted" data-action="second" type="button" aria-pressed="false">2nd</button>
+                <button class="calc-key key-muted" data-action="open-paren" type="button">(</button>
+                <button class="calc-key key-muted" data-action="close-paren" type="button">)</button>
+                <button class="calc-key key-muted" data-action="backspace" type="button" aria-label="Delete last digit">DEL</button>
+
+                <button class="calc-key key-function trig-key" data-function="sin" type="button">sin</button>
+                <button class="calc-key key-function trig-key" data-function="cos" type="button">cos</button>
+                <button class="calc-key key-function trig-key" data-function="tan" type="button">tan</button>
+                <button class="calc-key key-function" data-function="sqrt" type="button">√x</button>
+
+                <button class="calc-key key-function" data-function="ln" type="button">ln</button>
+                <button class="calc-key key-function" data-function="log" type="button">log</button>
+                <button class="calc-key key-function" data-function="square" type="button">x²</button>
+                <button class="calc-key key-function" data-operator="^" type="button" aria-label="Raise to a power">xʸ</button>
+
+                <button class="calc-key key-function" data-function="reciprocal" type="button">1/x</button>
+                <button class="calc-key key-function" data-function="factorial" type="button">n!</button>
+                <button class="calc-key key-constant" data-constant="pi" type="button">π</button>
+                <button class="calc-key key-constant" data-constant="e" type="button">e</button>
+
+                <button class="calc-key key-muted" data-action="clear" type="button">AC</button>
+                <button class="calc-key key-muted" data-action="sign" type="button" aria-label="Change sign">±</button>
+                <button class="calc-key key-muted" data-action="percent" type="button">%</button>
+                <button class="calc-key key-operator" data-operator="/" type="button" aria-label="Divide">÷</button>
+
+                <button class="calc-key" data-number="7" type="button">7</button>
+                <button class="calc-key" data-number="8" type="button">8</button>
+                <button class="calc-key" data-number="9" type="button">9</button>
+                <button class="calc-key key-operator" data-operator="*" type="button" aria-label="Multiply">×</button>
+
+                <button class="calc-key" data-number="4" type="button">4</button>
+                <button class="calc-key" data-number="5" type="button">5</button>
+                <button class="calc-key" data-number="6" type="button">6</button>
+                <button class="calc-key key-operator" data-operator="-" type="button" aria-label="Subtract">−</button>
+
+                <button class="calc-key" data-number="1" type="button">1</button>
+                <button class="calc-key" data-number="2" type="button">2</button>
+                <button class="calc-key" data-number="3" type="button">3</button>
+                <button class="calc-key key-operator" data-operator="+" type="button" aria-label="Add">+</button>
+
+                <button class="calc-key key-zero" data-number="0" type="button">0</button>
+                <button class="calc-key" data-action="decimal" type="button">.</button>
+                <button class="calc-key key-equals" data-action="equals" type="button">=</button>
+            </div>
+            <section class="calculator-history" id="history-panel" aria-label="Calculation history" hidden>
+                <div class="history-heading">
+                    <h2>Recent calculations</h2>
+                    <button class="history-clear" id="history-clear" type="button">Clear history</button>
+                </div>
+                <p class="history-empty" id="history-empty">Your calculations will appear here.</p>
+                <ol class="history-list" id="history-list"></ol>
+            </section>
+            <p class="app-status" id="calculator-status" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

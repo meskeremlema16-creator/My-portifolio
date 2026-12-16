@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meskerem Tegegn - Information Systems student and aspiring web developer.">
+    <title>Meskerem | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <a class="brand" href="#home"><span class="brand-mark">M</span><span>Meskerem</span></a>
+
+        <div class="header-actions">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"
+                title="Switch theme">
+                <span class="theme-icon" aria-hidden="true">🌙</span>
+            </button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+        </div>
+
+        <nav class="navigation" id="navigation">
+            <ul>
+                <li><a class="nav-link active" href="#home">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#skills">Skills</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#education">Education</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section class="hero section" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">Hello, I'm <span class="wave">✋</span></p>
+                <h1>Meskerem</h1>
+                <h2><span id="typing-text">Information Systems Student</span><span class="cursor">|</span></h2>
+                <p class="hero-description">
+                    I build modern and user-friendly websites with passion and creativity.
+                    I enjoy technology, solving problems, and learning new skills.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View My Projects</a>
+                    <a class="button button-secondary" href="#contact">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="photo-frame">
+                    <img src="images/image.jpg" alt="Meskerem's profile" class="profile-photo"
+                        onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='grid';">
+                    <div class="photo-fallback" id="photo-fallback">M</div>
+                </div>
+                <span class="floating-dot dot-one"></span>
+                <span class="floating-dot dot-two"></span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">A little about me</p>
+                    <h2>About Me</h2>
+                    <span class="heading-line"></span>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-avatar">
+                        <img src="css/images/profile.jpg" alt="Meskerem"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                        <span class="avatar-fallback">M</span>
+                    </div>
+                    <div class="about-copy">
+                        <p>
+                            I am Meskerem, an Information Systems student at Wollo University.
+                            I am passionate about technology, web development, and problem-solving.
+                            My goal is to become a skilled web developer and create useful digital solutions.
+                        </p>
+                        <div class="stats">
+                            <div><strong>3rd</strong><span>Year student</span></div>
+                            <div><strong>2+</strong><span>Projects built</span></div>
+                            <div><strong>5+</strong><span>Technologies</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">What I am learning</p>
+                    <h2>My Skills</h2>
+                    <span class="heading-line"></span>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card"><span class="skill-icon">🌐</span>
+                        <h3>HTML5</h3>
+                        <p>Building webpage structure and content.</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-icon">🎨</span>
+                        <h3>CSS3</h3>
+                        <p>Styling, layouts, and responsive design.</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-icon">⚡</span>
+                        <h3>JavaScript</h3>
+                        <p>Adding interaction to websites.</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-icon">☕</span>
+                        <h3>Java</h3>
+                        <p>Learning object-oriented programming.</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-icon">⌘</span>
+                        <h3>C++</h3>
+                        <p>Practicing programming fundamentals.</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-icon">🗣</span>
+                        <h3>Communication</h3>
+                        <p>Collaboration and problem-solving.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">What I have built</p>
+                    <h2>My Projects</h2>
+                    <span class="heading-line"></span>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-art art-calculator">🧮</div>
+                        <div class="project-info">
+                            <h3>Scientific Calculator</h3>
+                            <p>A scientific calculator with advanced functions, angle modes, memory, calculation history, and keyboard support.</p>
+                            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="calculator.html" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-art art-planner">📋</div>
+                        <div class="project-info">
+                            <h3>Daily Planning</h3>
+                            <p>A simple organization app to manage and track daily activities efficiently.</p>
+                            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="daily-planner.html" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-art art-study">📚</div>
+                        <div class="project-info">
+                            <h3>Student Study Hub</h3>
+                            <p>A student learning space for organizing study tasks and useful resources.</p>
+                            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="student-study-hub.html" target="_blank" rel="noopener noreferrer">View Project
+                                ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">My learning journey</p>
+                    <h2>Education</h2>
+                    <span class="heading-line"></span>
+                </div>
+
+                <div class="education-card">
+                    <span class="timeline-dot"></span>
+                    <p class="education-date">2024 – Present</p>
+                    <h3>BSc in Information Systems</h3>
+                    <p>Wollo University</p>
+                    <small>Ethiopia</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Let's work together</p>
+                    <h2>Get In Touch</h2>
+                    <span class="heading-line"></span>
+                    <p class="contact-intro">Available for collaboration, project ideas, or just to say hello.</p>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-details">
+                        <p><span>✉</span> meskerem@example.com</p>
+                        <p><span>📍</span> Ethiopia</p>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message..."
+                            required></textarea>
+
+                        <button class="button button-primary" type="submit">Send Message</button>
+                        <p class="form-status" id="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Meskerem. All rights reserved.</p>
+        <small>Designed and built with care.</small>
+    </footer>
+
+    <script src=".js"></script>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Organize study tasks and useful learning resources.">
+    <title>Student Study Hub | Meskerem</title>
+    <link rel="stylesheet" href="css/apps.css">
+    <script src="js/study-hub.js" defer></script>
+</head>
+<body class="app-page">
+    <main class="app-shell">
+        <a class="back-link" href="index.html#projects">← Back to portfolio</a>
+        <header class="app-heading">
+            <p class="app-eyebrow">Learn with intention</p>
+            <h1>Student Study Hub</h1>
+            <p>Keep study tasks and helpful links together in one place.</p>
+        </header>
+
+        <div class="hub-grid">
+            <section class="app-panel" aria-labelledby="study-tasks-title">
+                <h2 id="study-tasks-title">Study tasks</h2>
+                <form class="entry-form stacked-form" id="study-form">
+                    <label for="study-title">Task</label>
+                    <input id="study-title" name="title" type="text" maxlength="120" placeholder="e.g. Review database notes" required>
+                    <label for="study-subject">Subject</label>
+                    <input id="study-subject" name="subject" type="text" maxlength="60" placeholder="e.g. Information Systems" required>
+                    <label for="study-date">Due date (optional)</label>
+                    <input id="study-date" name="date" type="date">
+                    <button class="app-button" type="submit">Add study task</button>
+                </form>
+                <p class="app-status" id="study-status" aria-live="polite"></p>
+                <ul class="entry-list" id="study-list" aria-label="Study tasks"></ul>
+                <p class="empty-state" id="study-empty">No study tasks yet. Add one to get started.</p>
+            </section>
+
+            <section class="app-panel" aria-labelledby="resources-title">
+                <h2 id="resources-title">Useful resources</h2>
+                <form class="entry-form stacked-form" id="resource-form">
+                    <label for="resource-title">Resource name</label>
+                    <input id="resource-title" name="title" type="text" maxlength="100" placeholder="e.g. JavaScript guide" required>
+                    <label for="resource-url">Web address</label>
+                    <input id="resource-url" name="url" type="url" placeholder="https://example.com" required>
+                    <button class="app-button" type="submit">Save resource</button>
+                </form>
+                <p class="app-status" id="resource-status" aria-live="polite"></p>
+                <ul class="entry-list" id="resource-list" aria-label="Saved resources"></ul>
+                <p class="empty-state" id="resource-empty">Save a useful learning link here.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
